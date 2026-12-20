@@ -1,0 +1,51 @@
+// Montix Aura icon set — 24 grid, 1.6 stroke, round caps (same drawing as Figma Icon/*)
+const P = {
+  home: 'M4 11l8-7 8 7v8a1 1 0 0 1-1 1h-4v-6h-6v6H5a1 1 0 0 1-1-1z',
+  image: 'M4 5h16v14H4z M4 16l5-5 4 4 3-3 4 4 M15.5 9.5a1.5 1.5 0 1 0 0-.01',
+  video: 'M3 6h13v12H3z M16 10l5-3v10l-5-3',
+  aura: 'M12 4a8 8 0 1 0 6.93 4 M16 5.07a1.6 1.6 0 1 0 0 .01',
+  dice: 'M5 5h14v14H5z M9 9h.01 M15 9h.01 M12 12h.01 M9 15h.01 M15 15h.01',
+  music: 'M9 18V5l11-2v13 M9 18a3 3 0 1 1-6 0 3 3 0 0 1 6 0z M20 16a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
+  heart: 'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z',
+  heartFill: 'M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z',
+  gear: 'M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M19 12l2-1-1-3-2 .3-1.4-1.4.3-2-3-1-1 2h-2l-1-2-3 1 .3 2L5.8 7.3 4 7l-1 3 2 1v2l-2 1 1 3 2-.3 1.4 1.4-.3 2 3 1 1-2h2l1 2 3-1-.3-2 1.4-1.4 2 .3 1-3-2-1z',
+  user: 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 20c1.5-3.5 4.5-5 8-5s6.5 1.5 8 5',
+  search: 'M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14z M20 20l-4-4',
+  play: 'M8 5v14l11-7z', pause: 'M8 5h3v14H8z M13 5h3v14h-3z',
+  prev: 'M6 5v14 M18 5L9 12l9 7z', next: 'M18 5v14 M6 5l9 7-9 7z',
+  shuffle: 'M3 7h3c5 0 7 10 12 10h3 M3 17h3c2 0 3-1.5 4-3 M14 10c1-1.5 2-3 4-3h3 M18 4l3 3-3 3 M18 14l3 3-3 3',
+  repeat: 'M4 12V9a3 3 0 0 1 3-3h12 M16 3l3 3-3 3 M20 12v3a3 3 0 0 1-3 3H5 M8 21l-3-3 3-3',
+  volume: 'M4 9h4l5-4v14l-5-4H4z M16 9a4 4 0 0 1 0 6 M18.5 6.5a8 8 0 0 1 0 11',
+  mute: 'M4 9h4l5-4v14l-5-4H4z M17 9l5 6 M22 9l-5 6',
+  expand: 'M4 9V4h5 M20 9V4h-5 M4 15v5h5 M20 15v5h-5', collapse: 'M9 4v5H4 M15 4v5h5 M9 20v-5H4 M15 20v-5h5',
+  queue: 'M4 6h16 M4 12h10 M4 18h10 M17 15v6l4-3z',
+  moon: 'M20 14A8 8 0 1 1 10 4a6.5 6.5 0 0 0 10 10z',
+  sliders: 'M4 6h10 M18 6h2 M4 12h4 M12 12h8 M4 18h12 M20 18h0 M14 4v4 M8 10v4 M16 16v4',
+  wave: 'M3 12h2 M7 8v8 M11 5v14 M15 9v6 M19 11v2 M21 12h0',
+  close: 'M6 6l12 12 M18 6L6 18', check: 'M5 12.5l4.5 4.5L19 7',
+  plus: 'M12 5v14 M5 12h14', minus: 'M5 12h14',
+  chevL: 'M15 5l-7 7 7 7', chevR: 'M9 5l7 7-7 7', chevD: 'M5 9l7 7 7-7', chevU: 'M5 15l7-7 7 7',
+  arrowL: 'M20 12H5 M11 6l-6 6 6 6',
+  tv: 'M3 5h18v12H3z M8 21h8 M12 17v4', phone: 'M7 3h10v18H7z M11 18h2',
+  qr: 'M4 4h6v6H4z M14 4h6v6h-6z M4 14h6v6H4z M14 14h2v2h-2z M18 14h2 M14 18h2 M18 18h2v2',
+  wifiOff: 'M2 8.5a15 15 0 0 1 5-2.7 M22 8.5A15 15 0 0 0 11 5 M5 12a10 10 0 0 1 4-2 M19 12a10 10 0 0 0-3-1.8 M8.5 15.5a5 5 0 0 1 7 0 M12 19h.01 M3 3l18 18',
+  alert: 'M12 4l9 16H3z M12 10v4 M12 17h.01', info: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 11v5 M12 8h.01',
+  refresh: 'M20 11a8 8 0 0 0-14.5-4.5L4 8 M4 4v4h4 M4 13a8 8 0 0 0 14.5 4.5L20 16 M20 20v-4h-4',
+  lock: 'M6 11h12v9H6z M8 11V8a4 4 0 0 1 8 0v3',
+  external: 'M14 4h6v6 M20 4l-9 9 M18 14v6H4V6h6', bookmark: 'M6 4h12v16l-6-4-6 4z',
+  skip: 'M5 5l9 7-9 7z M18 5v14', eye: 'M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  feather: 'M20 4C10 4 6 10 6 18l-2 2 M6 18c6 0 10-3 12-8 M10 14l6-6',
+  clock: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M12 7v5l3 2',
+  link: 'M10 14a4 4 0 0 0 5.66 0l3-3a4 4 0 0 0-5.66-5.66l-1 1 M14 10a4 4 0 0 0-5.66 0l-3 3a4 4 0 0 0 5.66 5.66l1-1',
+  cast: 'M3 8V6h18v12h-6 M3 12a6 6 0 0 1 6 6 M3 15.5a2.5 2.5 0 0 1 2.5 2.5 M3 18.5h.01',
+  drag: 'M9 6h.01 M15 6h.01 M9 12h.01 M15 12h.01 M9 18h.01 M15 18h.01',
+  more: 'M5 12h.01 M12 12h.01 M19 12h.01', youtube: 'M3 7.5A3 3 0 0 1 6 5h12a3 3 0 0 1 3 2.5v9A3 3 0 0 1 18 19H6a3 3 0 0 1-3-2.5z M10 9v6l5-3z',
+  crossfade: 'M3 17C9 17 9 7 15 7h6 M3 7c6 0 6 10 12 10h6', gauge: 'M4 16a8 8 0 1 1 16 0 M12 16l4-5',
+  google: 'M20 12.2c0-.6-.1-1.2-.2-1.7H12v3.3h4.5a3.9 3.9 0 0 1-1.7 2.5v2.1h2.7c1.6-1.5 2.5-3.6 2.5-6.2z M12 20.5c2.3 0 4.2-.8 5.5-2.1l-2.7-2.1c-.7.5-1.7.8-2.8.8-2.2 0-4-1.5-4.7-3.4H4.5v2.2a8.5 8.5 0 0 0 7.5 4.6z M7.3 13.7a5 5 0 0 1 0-3.4V8.1H4.5a8.5 8.5 0 0 0 0 7.8z M12 6.9c1.2 0 2.3.4 3.2 1.2l2.4-2.4A8.5 8.5 0 0 0 4.5 8.1l2.8 2.2C8 8.4 9.8 6.9 12 6.9z',
+};
+const FILLED = new Set(['play', 'pause', 'heartFill', 'skip']);
+export const ic = (name, size = 20, cls = '') => {
+  const d = P[name] || P.info; const fill = FILLED.has(name);
+  return `<svg class="i ${cls}" width="${size}" height="${size}" viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="${fill ? 0 : 1.6}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+};
+export const mark = (size = 36) => `<svg width="${size}" height="${size}" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 12a20 20 0 1 0 17.32 10" fill="none" stroke="#F4EEE5" stroke-width="4" stroke-linecap="round"/><circle cx="42" cy="14.7" r="4.2" fill="#E9AC70"/></svg>`;
